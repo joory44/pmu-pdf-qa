@@ -1,7 +1,7 @@
 """
 ui_styles.py
 ------------
-تصميم الواجهة (CSS) بالهوية البصرية للمشروع: بنفسجي فاتح + زهري بارد لطيف، وخط Tajawal.
+تصميم الواجهة (CSS) بالهوية البصرية للمشروع: برغندي هادئ + وردي ترابي، وخط Tajawal.
 نفس الألوان مستخدمة في العرض التقديمي والتقرير النهائي.
 """
 from __future__ import annotations
@@ -11,15 +11,15 @@ from functools import lru_cache
 from pathlib import Path
 
 PALETTE = {
-    "plum": "#4E3F8F",      # بنفسجي داكن — العناوين
-    "violet": "#8B7BD8",    # بنفسجي — اللون الأساسي
-    "lilac": "#C9BDF2",     # ليلكي — الحدود
-    "lavender": "#EFEAFD",  # بنفسجي فاتح جداً — البطاقات
-    "pink": "#EC9EC0",      # زهري بارد — اللون المساند
-    "blush": "#FBE3EF",     # زهري فاتح
-    "mist": "#FBF9FF",      # الخلفية
-    "ink": "#2F2A4A",       # النص
-    "muted": "#7C7699",     # النص الثانوي
+    "plum": "#6B1E3A",      # برغندي داكن — العناوين
+    "violet": "#8C2F4F",    # برغندي — اللون الأساسي
+    "lilac": "#E3C4CE",     # وردي فاتح — الحدود
+    "lavender": "#F7EBEF",  # وردي فاتح جداً — البطاقات
+    "pink": "#C98A9E",      # وردي ترابي — اللون المساند
+    "blush": "#FBF1F3",     # وردي فاتح
+    "mist": "#FDF9F8",      # الخلفية
+    "ink": "#3A1F28",       # النص
+    "muted": "#8A6A74",     # النص الثانوي
 }
 
 
@@ -76,7 +76,7 @@ html, body, p, h1, h2, h3, h4, h5, h6, label, li, button, input, textarea, selec
     background: linear-gradient(120deg, #FFFFFF 0%, {p['lavender']} 60%, {p['blush']} 100%);
     border: 1px solid {p['lilac']}; border-radius: 28px;
     padding: 1.5rem 2rem 1.3rem; margin-bottom: 1rem;
-    box-shadow: 0 18px 40px -26px rgba(78,63,143,.55);
+    box-shadow: 0 18px 40px -26px rgba(107,30,58,.55);
 }}
 .hero-top {{ display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }}
 .hero::after {{ content:''; position:absolute; width:280px; height:280px; border-radius:50%;
@@ -87,7 +87,7 @@ html, body, p, h1, h2, h3, h4, h5, h6, label, li, button, input, textarea, selec
 .pill {{ background: #fff; border: 1px solid {p['lilac']}; color: {p['plum']};
     border-radius: 999px; padding: 4px 12px; font-size: .85rem; font-weight: 500; }}
 .pill.dark {{ background: linear-gradient(135deg, {p['violet']}, {p['pink']}); color: #fff; border: none; display:inline-block; }}
-.hero img {{ height: 88px; position: relative; z-index: 1; background:#fff; border-radius: 16px; padding: 8px 12px; }}
+.hero img {{ height: 92px; position: relative; z-index: 1; }}
 
 /* الفريق */
 .team {{ display:grid; grid-template-columns: repeat(6, 1fr); gap:.5rem; margin-top: 1.1rem; position: relative; z-index: 1; }}
@@ -115,7 +115,7 @@ html, body, p, h1, h2, h3, h4, h5, h6, label, li, button, input, textarea, selec
 /* البطاقات */
 .card {{
     background: #FFFFFF; border: 1px solid {p['lilac']}; border-radius: 22px;
-    padding: 1.2rem 1.3rem; box-shadow: 0 10px 30px -24px rgba(78,63,143,.6);
+    padding: 1.2rem 1.3rem; box-shadow: 0 10px 30px -24px rgba(107,30,58,.6);
 }}
 .card h3 {{ color: {p['plum']}; font-weight: 800; font-size: 1.15rem; margin: 0 0 .3rem; }}
 .card p {{ color: {p['muted']}; margin: 0; font-size: .95rem; }}
@@ -135,7 +135,7 @@ html, body, p, h1, h2, h3, h4, h5, h6, label, li, button, input, textarea, selec
     font-weight: 700; padding: .55rem 1rem; transition: all .2s ease;
 }}
 .stButton > button:hover {{ border-color: {p['violet']}; color: {p['violet']}; transform: translateY(-1px);
-    box-shadow: 0 8px 18px -12px rgba(139,123,216,.9); }}
+    box-shadow: 0 8px 18px -12px rgba(140,47,79,.9); }}
 .stButton > button[kind="primary"] {{
     background: linear-gradient(135deg, {p['violet']} 0%, {p['pink']} 100%); color: #fff; border: none;
 }}

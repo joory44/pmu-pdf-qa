@@ -84,9 +84,6 @@ def settings_panel(settings: Settings, db) -> Settings:
         if isinstance(db, ChatDatabase):
             s = db.stats()
             st.caption(f"📁 {s['documents']} ملفات · 💬 {s['questions']} سؤال محفوظ")
-    status = "✅ مفتاح API جاهز" if settings.google_api_key else "⚠️ لا يوجد مفتاح API — افتحي الإعدادات"
-    left.markdown(f'<span class="pill">{status}</span> <span class="pill">النموذج: {settings.chat_model}</span>',
-                  unsafe_allow_html=True)
     return settings
 
 
@@ -281,8 +278,7 @@ def document_screen(db) -> None:
     doc = st.session_state.doc
     st.markdown(
         f'<div class="docbar"><span class="name">📄 {doc.file_name}</span>'
-        f'<span class="stat">{doc.page_count} صفحات</span><span class="stat">{doc.chunk_count} مقطع</span>'
-        f'<span class="stat">{st.session_state.get("model_used", "")}</span></div>',
+        f'<span class="stat">{doc.page_count} صفحات</span><span class="stat">{doc.chunk_count} مقطع</span></div>',
         unsafe_allow_html=True,
     )
     c1, c2, c3 = st.columns([1, 1, 4])

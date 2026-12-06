@@ -164,6 +164,17 @@ html, body, p, h1, h2, h3, h4, h5, h6, label, li, button, input, textarea, selec
 .topic {{ display:inline-block; background: linear-gradient(135deg, {p['violet']}, {p['pink']}); color:#fff; border-radius: 999px; padding: 3px 12px; margin: 3px; font-size: .85rem; }}
 
 .footer {{ text-align:center; color: {p['muted']}; font-size: .85rem; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid {p['lilac']}; }}
+/* الجوال */
+@media (max-width: 768px) {{
+  .hero {{ padding: 1.1rem 1rem; }}
+  .hero-top {{ flex-direction: column-reverse; align-items: flex-start; gap: .8rem; }}
+  .hero h1 {{ font-size: 1.45rem; }}
+  .hero img {{ height: 64px; }}
+  .team {{ grid-template-columns: repeat(2, 1fr); }}
+  .stepper {{ flex-wrap: wrap; justify-content: space-between; row-gap: .7rem; }}
+  .st-line {{ display: none; }}
+  .st-item {{ width: 48%; }}
+}}
 </style>
 """
 

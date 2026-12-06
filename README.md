@@ -49,7 +49,7 @@ streamlit run app.py
 ## النشر على Streamlit Community Cloud (لرابط الباركود)
 1. ارفعي المجلد على GitHub (بدون ملف `.env`).
 2. من https://share.streamlit.io اختاري **Create app** ثم المستودع وملف `app.py`.
-3. في خانة **App URL** اكتبي: `pmu-pdf-qa` ليصبح الرابط `https://pmu-pdf-qa.streamlit.app` (نفس رابط الباركود في العرض والتقرير).
+3. في خانة **App URL** اكتبي: `pmu-smart-pdf` ليصبح الرابط `https://pmu-smart-pdf.streamlit.app` (نفس رابط الباركود في العرض والتقرير).
 4. من **Advanced settings → Secrets** أضيفي: `GOOGLE_API_KEY = "المفتاح"`.
 
 ## المكتبات الخارجية المستخدمة
